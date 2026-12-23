@@ -2,7 +2,7 @@
 FREE BOBUX
 
 # ONLY NEEDS
-- c++ compiler
+- C++ compiler
 
 # INSTALL NOW
 ```git clone https://github.com/linuxnoodle/free-bobux && cd free-bobux && make```
